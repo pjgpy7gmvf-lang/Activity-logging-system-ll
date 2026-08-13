@@ -1,0 +1,24 @@
+{
+  "entities": {
+    "attendance_records": {
+      "title": "Attendance Record",
+      "description": "Student activity attendance records per dorm and activity",
+      "type": "document",
+      "properties": {
+        "date": { "type": "string", "description": "Date YYYY-MM-DD" },
+        "time": { "type": "string", "description": "Time HH:mm" },
+        "activityType": { "type": "string", "description": "Type of activity" },
+        "dormName": { "type": "string", "description": "Name of dormitory" },
+        "totalCount": { "type": "number", "description": "Total students count" },
+        "presentCount": { "type": "number", "description": "Present count" },
+        "sickCount": { "type": "number", "description": "Sick count" },
+        "homeCount": { "type": "number", "description": "Home count" },
+        "trayCount": { "type": "number", "description": "Tray count" },
+        "activityCount": { "type": "number", "description": "Activity count" },
+        "absentCount": { "type": "number", "description": "Absent count" },
+        "absentStudentNames": { "type": "string", "description": "Comma separated names of absent students" },
+        "recordedBy": { "type": "string", "description": "Recorded by person" }
+      }
+    }
+  }
+}
